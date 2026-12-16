@@ -38,13 +38,9 @@ const adsOn = Object.values(adsConfig.slots).some((slot) => {
     <div id="privacy" class="fine">
       <h2>Privacy</h2>
       <p>
-        This is a static site. It has no accounts and does not ask for your {siteConfig.gameTitle} login.
-        {gaOn
-          ? 'Google Analytics is enabled with the measurement id in site config.'
-          : 'Google Analytics is not loaded, because analytics.gaId is empty.'}
-        {adsOn
-          ? ' A labeled Adsterra placement loads where a zone key is set.'
-          : ' Advertisements are not loaded, because the Adsterra Native Banner zone key is still empty.'}
+        This is an independent fan reference with no user accounts or {siteConfig.gameTitle} login forms.
+        {gaOn ? ' Anonymous traffic analytics are used to improve guide accuracy.' : ''}
+        {adsOn ? ' Sponsored placements are clearly labeled.' : ''}
       </p>
       <p>© {year} {siteConfig.domain}. {siteConfig.gameTitle} © {siteConfig.publisher}. Steam AppID {siteConfig.steamAppId}.</p>
     </div>
